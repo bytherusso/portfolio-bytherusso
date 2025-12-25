@@ -1,0 +1,39 @@
+/* IMPORTAR FUENTES: Outfit (Títulos modernos) e Inter (Cuerpo limpio) y Rubik (Graffiti) */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Outfit:wght@700;900&family=Rubik+Wet+Paint&display=swap');
+
+:root {
+  /* Base Elegante Oscura */
+  --bg-main: #050505;       /* Negro casi puro */
+  --bg-secondary: #121212;  /* Un poco más claro para contraste */
+  
+  /* Paleta de Acento "Cyberpunk Premium" */
+  --accent-purple: #8b5cf6; /* Violeta Eléctrico */
+  --accent-cyan: #06b6d4;   /* Azul Cian Neón */
+  --accent-pink: #ec4899;   /* Magenta Intenso */
+  /* Usaremos principalmente el violeta como base, pero los otros para degradados */
+  --accent: var(--accent-purple); 
+  
+  --text-primary: #ffffff;
+  --text-muted: #a3a3a3;
+  
+  --border: rgba(255, 255, 255, 0.05);
+  
+  /* Tipografías Actualizadas */
+  --font-heading: 'Outfit', sans-serif; /* Moderna, geométrica, impactante */
+  --font-body: 'Inter', sans-serif;     /* Súper limpia y legible */
+  --font-graffiti: 'Rubik Wet Paint', cursive;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-main);
+  /* Eliminamos el patrón de puntos de la versión "fun", volvemos al negro limpio */
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  overflow-x: hidden;
+}
+
+html {
+  scroll-behavior: smooth;
+}
